@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mental Disorder Prediction</title>
+  <link rel="stylesheet" href="static/styles.css">
+</head>
+<body>
+  <div class='container'>
+    <h1>Mental Disorder Detection</h1>
+    <form action='/predict' method='POST'>
+
+      <label for='Sadness'>Sadness</label>
+      <select name='Sadness' required>
+        <option value='1'>Seldom</option>
+        <option value='2'>Sometimes</option>
+        <option value='3'>Usually</option>
+        <option value='4'>Most-Often</option>
+      </select>
+
+      <label for='Euphoric'>Euphoric</label>
+      <select name='Euphoric' required>
+        <option value='1'>Seldom</option>
+        <option value='2'>Sometimes</option>
+        <option value='3'>Usually</option>
+        <option value='4'>Most-Often</option>
+      </select>
+
+      <label for='Exhausted'>Exhaustion</label>
+      <select name='Exhausted' required>
+        <option value='1'>Seldom</option>
+        <option value='2'>Sometimes</option>
+        <option value='3'>Usually</option>
+        <option value='4'>Most-Often</option>
+      </select>
+
+      <label for='Sleep dissorder'>Sleep Disorder</label>
+      <select name='Sleep dissorder' required>
+        <option value='1'>Seldom</option>
+        <option value='2'>Sometimes</option>
+        <option value='3'>Usually</option>
+        <option value='4'>Most-Often</option>
+      </select>
+
+      <label>Mood Swing</label>
+      <select name="Mood Swing">
+        <option value="Yes">Yes</option>
+        <option value="No">No</option>
+      </select>
+
+      <label>Suicidal Thoughts</label>
+      <select name="Suicidal thoughts">
+        <option value="Yes">Yes</option>
+        <option value="No">No</option>
+      </select>
+
+      <label>Authority Respect</label>
+      <select name="Authority Respect">
+        <option value="Yes">Yes</option>
+        <option value="No">No</option>
+      </select>
+
+      <label>Nervous Break-down</label>
+      <select name="Nervous Break-down">
+        <option value="Yes">Yes</option>
+        <option value="No">No</option>
+      </select>
+
+      <label>Overthinking</label>
+      <select name="Overthinking">
+        <option value="Yes">Yes</option>
+        <option value="No">No</option>
+      </select>
+
+      <label for='Sexual Activity'>Sexual Activity (1-5)</label>
+      <input type='number' name='sexual_activity' min='1' max='5' required>
+
+      <label for='Concentration'>Concentration (1-5)</label>
+      <input type='number' name='Concentration' min='1' max='5' required>
+
+      <label for='Optimisim'>Optimism (1-5)</label>
+      <input type='number' name='Optimisim' min='1' max='5' required>
+
+      <button type='submit'>Predict</button>
+    </form>
+  </div>
+</body>
+</html>
